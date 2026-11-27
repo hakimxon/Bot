@@ -36,6 +36,7 @@ ADMIN_ID = int(os.getenv("ADMIN_ID"))
 
 # Xatolar va jarayonni terminalda ko'rish uchun
 logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
